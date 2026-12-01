@@ -150,4 +150,13 @@
       if (es[0].isIntersecting && !started) { started = true; run(); setInterval(run, 2800); }
     }); eo.observe($('#eases'));
   } else dots.forEach(function (d) { d.style.transform = 'translateX(' + (d.parentNode.clientWidth - 22) + 'px)'; });
+
+  /* open a collapsed group when its anchor is used */
+  function openHash() {
+    var h = location.hash; if (h.length < 2) return;
+    var el = null; try { el = document.getElementById(decodeURIComponent(h.slice(1))); } catch (e) {}
+    while (el) { if (el.tagName === 'DETAILS') el.open = true; el = el.parentElement; }
+  }
+  window.addEventListener('hashchange', openHash); openHash();
+  $$('a[href^="#"]').forEach(function (a) { a.addEventListener('click', function () { var id = a.getAttribute('href').slice(1), t = id && document.getElementById(id); if (t && t.tagName === 'DETAILS') t.open = true; }); });
 })();
