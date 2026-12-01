@@ -1,0 +1,80 @@
+{
+  "brand": "TechNext",
+  "edition": "Brand guidelines, Edition II, December 2026",
+  "legalName": "TECHNEXT PTE. LTD.",
+  "uen": "202699888G",
+  "address": "261 Waterloo Street, #03-36, Waterloo Centre, Singapore 180261",
+  "offices": [
+    "Singapore HQ",
+    "Taguig City (Philippines)",
+    "Ho Chi Minh City (Vietnam)"
+  ],
+  "website": "technext.asia",
+  "email": "hello@technext.asia",
+  "emailNotes": "plain text, never sales@",
+  "brandLine": "We advise first, then deliver the whole solution.",
+  "servicesLine": "Business systems, BIR compliance and AI automation",
+  "cta": {
+    "brand": "Talk to an Expert Adviser",
+    "bir": "Talk to BIR Expert Adviser"
+  },
+  "campaignOffer": "5 Days* BIR CAS Set-Up",
+  "campaignFootnote": [
+    "*5 Days is for standard technical deployments with clean, reconciled data ledgers.",
+    "TechNext is not affiliated with the BIR."
+  ],
+  "partnerWording": "Odoo Ready Partner in Singapore (Singapore only; never Certified)",
+  "experts": [
+    {
+      "name": "Jeric Bulayungan",
+      "role": "Business Development"
+    },
+    {
+      "name": "Neil Matan",
+      "role": "BIR Compliance Expert"
+    }
+  ],
+  "nexi": {
+    "pronouns": "she/her",
+    "show": "Nexi Explains",
+    "tagline": "Offended by mess, soft on people.",
+    "minSize": "30 mm print / 120 px screen",
+    "grounds": "Brand Blue or Wash, never plain white"
+  },
+  "colours": {
+    "blue": "#3167CA",
+    "deep": "#1E4691",
+    "light": "#6FA0F5",
+    "pale": "#DDE7F8",
+    "wash": "#EAF0FB",
+    "ink": "#1F1F3D",
+    "white": "#FFFFFF"
+  },
+  "fonts": {
+    "display": "Plus Jakarta Sans",
+    "text": "Inter",
+    "comic": "Bangers (Nexi only)",
+    "hand": "Caveat (one kicker)"
+  },
+  "logoKit": "TechNext Logos (2026-11-16)",
+  "retired": [
+    "Odoo ERP Solution and AI Automation",
+    "IoT - Apps - Networks",
+    "sales@technext.asia",
+    "Set up a meeting",
+    "Get a call from an Odoo adviser",
+    "5 Day / 5-day / 5 Day Express",
+    "Odoo Ready Partner outside Singapore",
+    "old stacked TECHNEXT caps logo"
+  ],
+  "never": [
+    "fixed prices",
+    "free Odoo",
+    "BIR logo or BIR affiliation",
+    "client names on public pages",
+    "people or stock photos in ads and posters",
+    "dark mode",
+    "cream backgrounds",
+    "icon tiles"
+  ]
+}
